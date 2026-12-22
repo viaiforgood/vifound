@@ -397,73 +397,73 @@ export default function App() {
 
       {/* Navigation Header */}
       <header className="sticky top-0 z-40 backdrop-blur-xl bg-[#030712]/85 border-b border-slate-800/80">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-          <div className="flex items-center space-x-4">
-            <a href="#" className="flex items-center space-x-3 group">
-              <BrandMark className="w-11 h-11 rounded-xl shadow-lg shadow-amber-500/15 group-hover:scale-105 transition-transform duration-200 shrink-0" />
-              <div>
-                <div className="flex items-center space-x-2">
-                  <span className="text-lg sm:text-xl font-bold tracking-tight text-white group-hover:text-amber-300 transition-colors">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-20 flex items-center justify-between gap-3">
+          <div className="flex items-center min-w-0 shrink-0">
+            <a href="#" className="flex items-center space-x-2.5 sm:space-x-3 group">
+              <BrandMark className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl shadow-lg shadow-amber-500/15 group-hover:scale-105 transition-transform duration-200 shrink-0" />
+              <div className="min-w-0">
+                <div className="flex items-baseline space-x-1.5 whitespace-nowrap">
+                  <span className="text-base sm:text-xl font-bold tracking-tight text-white group-hover:text-amber-300 transition-colors">
                     {SITE_CONFIG.brandZh}
                   </span>
-                  <span className="text-base sm:text-lg font-medium text-amber-400">
+                  <span className="text-sm sm:text-base font-medium text-amber-400">
                     · {SITE_CONFIG.brandEn}
                   </span>
                 </div>
-                <div className="text-[11px] text-slate-400 hidden sm:block tracking-wide">
-                  {SITE_CONFIG.sloganZh} · {SITE_CONFIG.sloganEn}
+                <div className="text-[11px] text-slate-400 hidden xl:block tracking-wide whitespace-nowrap">
+                  {SITE_CONFIG.sloganZh}
                 </div>
               </div>
             </a>
           </div>
 
           {/* Desktop Nav Items */}
-          <nav className="hidden lg:flex items-center space-x-1">
+          <nav className="hidden lg:flex items-center space-x-1 shrink-0">
             <button
               onClick={() => {
                 setActiveTab('demoday');
                 document.getElementById('core-pillars')?.scrollIntoView({ behavior: 'smooth' });
               }}
-              className={`px-3.5 py-2 rounded-lg text-sm font-medium transition-colors ${
+              className={`px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
                 activeTab === 'demoday'
                   ? 'text-amber-400 bg-amber-500/10 border border-amber-500/30'
                   : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
               }`}
             >
-              闭门 Demo Day
+              Demo Day
             </button>
             <button
               onClick={() => {
                 setActiveTab('founders');
                 document.getElementById('core-pillars')?.scrollIntoView({ behavior: 'smooth' });
               }}
-              className={`px-3.5 py-2 rounded-lg text-sm font-medium transition-colors ${
+              className={`px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
                 activeTab === 'founders'
                   ? 'text-amber-400 bg-amber-500/10 border border-amber-500/30'
                   : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
               }`}
             >
-              联创与共创圈
+              联创共创圈
             </button>
             <button
               onClick={() => {
                 setActiveTab('design-partners');
                 document.getElementById('core-pillars')?.scrollIntoView({ behavior: 'smooth' });
               }}
-              className={`px-3.5 py-2 rounded-lg text-sm font-medium transition-colors ${
+              className={`px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
                 activeTab === 'design-partners'
                   ? 'text-amber-400 bg-amber-500/10 border border-amber-500/30'
                   : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
               }`}
             >
-              设计伙伴 (DP)
+              设计伙伴
             </button>
             <button
               onClick={() => {
                 setActiveTab('advisors');
                 document.getElementById('core-pillars')?.scrollIntoView({ behavior: 'smooth' });
               }}
-              className={`px-3.5 py-2 rounded-lg text-sm font-medium transition-colors ${
+              className={`px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
                 activeTab === 'advisors'
                   ? 'text-amber-400 bg-amber-500/10 border border-amber-500/30'
                   : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
@@ -473,24 +473,24 @@ export default function App() {
             </button>
             <a
               href="#showcase"
-              className="px-3.5 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors"
+              className="px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors"
             >
-              社区项目展示
+              项目展示
             </a>
           </nav>
 
           {/* Action CTAs */}
-          <div className="flex items-center space-x-3">
+          <div className="flex items-center space-x-2.5 shrink-0">
             <button
               onClick={() => {
                 setModalType('connector');
                 setShowSubmitModal(true);
                 setSubmissionSuccess(false);
               }}
-              className="hidden sm:inline-flex items-center px-4 py-2 rounded-lg text-xs font-semibold text-slate-200 bg-slate-800 hover:bg-slate-700 border border-slate-700 transition-all shadow-sm"
+              className="hidden sm:inline-flex items-center px-3.5 py-2 rounded-lg text-xs font-semibold whitespace-nowrap text-slate-200 bg-slate-800 hover:bg-slate-700 border border-slate-700 transition-all shadow-sm"
             >
-              <Handshake className="w-3.5 h-3.5 mr-1.5 text-amber-400" />
-              生态伙伴报名
+              <Handshake className="w-3.5 h-3.5 mr-1.5 text-amber-400 shrink-0" />
+              生态伙伴
             </button>
             <button
               onClick={() => {
@@ -498,10 +498,10 @@ export default function App() {
                 setShowSubmitModal(true);
                 setSubmissionSuccess(false);
               }}
-              className="inline-flex items-center px-4 py-2 rounded-lg text-xs font-semibold text-slate-950 bg-gradient-to-r from-amber-400 via-amber-300 to-yellow-400 hover:from-amber-300 hover:to-yellow-300 transition-all shadow-lg shadow-amber-500/20"
+              className="inline-flex items-center px-3.5 py-2 rounded-lg text-xs font-semibold whitespace-nowrap text-slate-950 bg-gradient-to-r from-amber-400 via-amber-300 to-yellow-400 hover:from-amber-300 hover:to-yellow-300 transition-all shadow-lg shadow-amber-500/20"
             >
-              <Rocket className="w-3.5 h-3.5 mr-1.5" />
-              加入校友创社区
+              <Rocket className="w-3.5 h-3.5 mr-1.5 shrink-0" />
+              加入校友创
             </button>
           </div>
         </div>
