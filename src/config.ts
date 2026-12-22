@@ -18,7 +18,7 @@ export const SITE_CONFIG = {
     },
     vouch: {
       zh: '校友荐',
-      en: 'AlumniVouch',
+      en: 'Alumni Vouch',
       url: 'https://alumnivouch.org/',
     },
     foundry: {

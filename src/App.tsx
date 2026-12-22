@@ -362,7 +362,7 @@ export default function App() {
               校友讯 · 校友荐 · 校友创
             </span>
             <span className="text-amber-200/80 hidden lg:inline">
-              | Alumni Signal · AlumniVouch · Alumni Foundry
+              | Alumni Signal · Alumni Vouch · Alumni Foundry
             </span>
           </div>
 
@@ -384,7 +384,7 @@ export default function App() {
               className="flex items-center hover:text-emerald-300 transition-colors"
             >
               <UserCheck className="w-3.5 h-3.5 mr-1 text-emerald-400" />
-              <span>校友荐 · AlumniVouch</span>
+              <span>校友荐 · Alumni Vouch</span>
             </a>
             <span className="text-slate-600">|</span>
             <span className="flex items-center text-amber-300 font-semibold bg-amber-500/10 px-2 py-0.5 rounded border border-amber-500/30">
@@ -647,7 +647,7 @@ export default function App() {
                 校友讯 · 校友荐 · 校友创
               </h2>
               <p className="text-slate-400 text-sm">
-                Alumni Signal · AlumniVouch · Alumni Foundry — 从前沿科技信息洞察、校友信任内推协作，到早期创业共创与社区资源支持。
+                Alumni Signal · Alumni Vouch · Alumni Foundry — 从前沿科技信息洞察、校友信任内推协作，到早期创业共创与社区资源支持。
               </p>
             </div>
 
@@ -677,7 +677,7 @@ export default function App() {
                 </a>
               </div>
 
-              {/* Pillar 2: AlumniVouch */}
+              {/* Pillar 2: Alumni Vouch */}
               <div className="glass-card p-6 rounded-2xl border border-slate-800 relative group hover:border-emerald-500/40 transition-all">
                 <div className="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mb-4">
                   <UserCheck className="w-6 h-6" />
@@ -686,7 +686,7 @@ export default function App() {
                   <span className="text-xs font-bold text-emerald-400 uppercase tracking-wide">人才与举荐</span>
                   <span className="text-xs text-slate-500">alumnivouch.org</span>
                 </div>
-                <h3 className="text-xl font-bold text-white mb-2">校友荐 · AlumniVouch</h3>
+                <h3 className="text-xl font-bold text-white mb-2">校友荐 · Alumni Vouch</h3>
                 <p className="text-xs text-emerald-300/80 font-medium mb-3">有校友具名，才叫举荐</p>
                 <p className="text-slate-400 text-xs leading-relaxed mb-6">
                   非营利校友具名内推与职业互助协作网络。基于真实经历佐证与声誉互信，减少无效海投，让优秀校友彼此看见。
@@ -936,7 +936,7 @@ export default function App() {
                         rel="noopener noreferrer"
                         className="text-emerald-300 hover:underline"
                       >
-                        校友荐 (AlumniVouch)
+                        校友荐 (Alumni Vouch)
                       </a>{' '}
                       支持核心工程师推荐。
                     </p>
@@ -1306,7 +1306,7 @@ export default function App() {
                     rel="noopener noreferrer"
                     className="hover:text-emerald-300 transition-colors"
                   >
-                    校友荐 · AlumniVouch
+                    校友荐 · Alumni Vouch
                   </a>
                 </li>
                 <li>
