@@ -1,8 +1,8 @@
 {
-  "name": "vifound",
-  "version": "1.0.0",
-  "description": "ViFound · 校友创 — 全球高校校友创始人与投资人网络 | 因校友相识，为共同事业同行 by VI AI Foundation, NACUAA & ZJUAA NC",
-  "homepage": "https://found.vi.fyi",
+  "name": "alumni-foundry",
+  "version": "2.0.0",
+  "description": "校友创 · Alumni Foundry — 汇聚校友，共创未来 | Where alumni build companies together. Nonprofit alumni founders community and resource network.",
+  "homepage": "https://alumnifoundry.org",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -20,7 +20,6 @@
     "@types/node": "^22.13.5",
     "@types/react": "^19.0.10",
     "@types/react-dom": "^19.0.4",
-    "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.5.3",
     "tailwindcss": "^3.4.17",

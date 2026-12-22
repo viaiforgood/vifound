@@ -1,0 +1,15 @@
+# Canonical 301 redirects to https://alumnifoundry.org
+https://www.alumnifoundry.org/* https://alumnifoundry.org/:splat 301!
+https://alumnifoundry.com/* https://alumnifoundry.org/:splat 301!
+https://www.alumnifoundry.com/* https://alumnifoundry.org/:splat 301!
+https://xiaoyouchuang.org/* https://alumnifoundry.org/:splat 301!
+https://www.xiaoyouchuang.org/* https://alumnifoundry.org/:splat 301!
+https://xiaoyouchuang.com/* https://alumnifoundry.org/:splat 301!
+https://www.xiaoyouchuang.com/* https://alumnifoundry.org/:splat 301!
+https://found.weiai.ai/* https://alumnifoundry.org/:splat 301!
+https://vifound.weiai.ai/* https://alumnifoundry.org/:splat 301!
+https://found.vi.fyi/* https://alumnifoundry.org/:splat 301!
+https://f.vi.fyi/* https://alumnifoundry.org/:splat 301!
+https://vifound.vi.fyi/* https://alumnifoundry.org/:splat 301!
+https://round.vi.fyi/* https://alumnifoundry.org/#core-pillars 301!
+https://vc.vi.fyi/* https://alumnifoundry.org/#showcase 301!

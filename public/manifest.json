@@ -1,0 +1,27 @@
+{
+  "name": "校友创 · Alumni Foundry",
+  "short_name": "Alumni Foundry",
+  "description": "汇聚校友，共创未来 — Where alumni build companies together. Nonprofit alumni founders community and resource network.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#0B1D36",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
