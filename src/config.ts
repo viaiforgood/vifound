@@ -9,6 +9,7 @@ export const SITE_CONFIG = {
   sloganZh: '汇聚校友，共创未来',
   sloganEn: 'Where alumni forge the future.',
   contactEmail: 'michael@alumnifoundry.org',
+  backupEmail: 'alumnifoundry@gmail.com',
   wechatOfficialAccount: 'agentalliance',
   trinity: {
     signal: {

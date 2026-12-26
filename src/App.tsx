@@ -1276,6 +1276,14 @@ export default function App() {
                   >
                     {SITE_CONFIG.contactEmail}
                   </a>
+                  <span className="mx-1.5 text-slate-700">·</span>
+                  备用：
+                  <a
+                    href={`mailto:${SITE_CONFIG.backupEmail}`}
+                    className="text-slate-400 hover:text-slate-200 hover:underline"
+                  >
+                    {SITE_CONFIG.backupEmail}
+                  </a>
                 </div>
                 <div>
                   微信公众号：<span className="text-slate-300 font-mono">{SITE_CONFIG.wechatOfficialAccount}</span>
@@ -1569,7 +1577,7 @@ export default function App() {
                   <span className="text-amber-300 font-mono">{SITE_CONFIG.wechatOfficialAccount}</span> 备注编号联系。
                 </p>
                 <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 text-[11px] text-slate-400 text-left space-y-1">
-                  <div>• 社区联络邮箱：{SITE_CONFIG.contactEmail}</div>
+                  <div>• 社区联络邮箱：{SITE_CONFIG.contactEmail}（备用：{SITE_CONFIG.backupEmail}）</div>
                   <div>• 微信公众号：{SITE_CONFIG.wechatOfficialAccount}</div>
                   <div>• 校友创为非营利公益社区，不运营基金且不收取任何费用。</div>
                 </div>
