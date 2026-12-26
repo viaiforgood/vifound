@@ -659,7 +659,7 @@ export default function App() {
                 </div>
                 <div className="flex items-center justify-between mb-2">
                   <span className="text-xs font-bold text-cyan-400 uppercase tracking-wide">信息与洞察</span>
-                  <span className="text-xs text-slate-500">alumnisignal.com</span>
+                  <span className="text-xs text-slate-500">alumnisignal.org</span>
                 </div>
                 <h3 className="text-xl font-bold text-white mb-2">校友讯 · Alumni Signal</h3>
                 <p className="text-xs text-cyan-300/80 font-medium mb-3">学人明辨 · 鉴往知来</p>
@@ -672,7 +672,7 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center text-xs font-semibold text-cyan-400 hover:text-cyan-300 transition-colors"
                 >
-                  <span>访问 alumnisignal.com</span>
+                  <span>访问 alumnisignal.org</span>
                   <ExternalLink className="w-3.5 h-3.5 ml-1" />
                 </a>
               </div>
@@ -1392,7 +1392,7 @@ export default function App() {
                     rel="noopener noreferrer"
                     className="hover:text-cyan-300 transition-colors"
                   >
-                    alumnisignal.com
+                    alumnisignal.org
                   </a>
                 </li>
                 <li>

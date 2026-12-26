@@ -8,13 +8,13 @@ export const SITE_CONFIG = {
   brandFull: '校友创 · Alumni Foundry',
   sloganZh: '汇聚校友，共创未来',
   sloganEn: 'Where alumni forge the future.',
-  contactEmail: 'michael@alumnisignal.com',
+  contactEmail: 'michael@alumnifoundry.org',
   wechatOfficialAccount: 'agentalliance',
   trinity: {
     signal: {
       zh: '校友讯',
       en: 'Alumni Signal',
-      url: 'https://alumnisignal.com/',
+      url: 'https://alumnisignal.org/',
     },
     vouch: {
       zh: '校友荐',
